@@ -1,8 +1,8 @@
 window.CHRISTMAS = {
   recipient: 'You',
-  sender: 'Someone who cares',
+  sender: 'With love',
   secondsPerPhoto: 4,
-  finalSeconds: 7,
+  finalSeconds: 10,
   loop: true,
   musicVolume: 0.55,
   photos: [
@@ -10,5 +10,5 @@ window.CHRISTMAS = {
     { src: 'assets/images/02.jpg', caption: 'Little things, lovely memories' },
     { src: 'assets/images/03.jpg', caption: 'December looks beautiful on you' }
   ],
-  message: 'May your Christmas be wrapped in warmth, filled with laughter, and sprinkled with a little magic.\nMay all the beautiful things in life find their way to you. ♡'
+  message: 'May your days be merry and bright.\nMay your heart be warm and happy.\n\nWishing you all the little joys\nthat make Christmas magical.'
 };
