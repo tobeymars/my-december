@@ -1,14 +1,14 @@
 window.CHRISTMAS = {
-  recipient: 'Bạn',
-  sender: 'Một người gửi yêu thương',
+  recipient: 'You',
+  sender: 'Someone who cares',
   secondsPerPhoto: 4,
   finalSeconds: 7,
   loop: true,
   musicVolume: 0.55,
   photos: [
-    { src: 'assets/images/01.jpg', caption: 'Một khoảnh khắc thật đẹp ♡' },
-    { src: 'assets/images/02.jpg', caption: 'Những điều nhỏ bé đáng yêu' },
-    { src: 'assets/images/03.jpg', caption: 'Tháng 12 thật dịu dàng' }
+    { src: 'assets/images/01.jpg', caption: 'A moment worth keeping ♡' },
+    { src: 'assets/images/02.jpg', caption: 'Little things, lovely memories' },
+    { src: 'assets/images/03.jpg', caption: 'December looks beautiful on you' }
   ],
-  message: 'Chúc bạn một mùa Giáng sinh thật ấm áp, bình an và luôn mỉm cười.\nMong mọi điều tốt đẹp nhất sẽ đến với bạn. ♡'
+  message: 'May your Christmas be wrapped in warmth, filled with laughter, and sprinkled with a little magic.\nMay all the beautiful things in life find their way to you. ♡'
 };
